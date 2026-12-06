@@ -1,0 +1,28 @@
+{
+  "slug": "kinshipgraph-ai-meta-genealogy-kinship-match",
+  "name": "KinshipGraph AI: Meta Genealogy & Kinship Matcher",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Social Genealogy & Viral Affinity AI",
+  "pitch_summary": "Automates Facebook Social Graph and Instagram relationship data analysis to calculate kinship probability matching and friend similarity scores, monetizing viral share loops through CronoCoins credits via Asaas PIX and visible VIP Gold badges.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_kinship_probability",
+    "generate_affinity_badge",
+    "process_cronocoins_checkout"
+  ],
+  "sample_payload": {
+    "user_facebook_id": "fb_graph_992817462",
+    "target_profile_id": "ig_target_554839201",
+    "include_genetic_trait_simulation": true,
+    "cronocoins_topup_amount": 50,
+    "asaas_billing_type": "PIX",
+    "enable_vip_gold_badge": true
+  },
+  "scopes": [
+    "public_profile",
+    "instagram_basic",
+    "pages_show_list",
+    "whatsapp_business_messaging"
+  ],
+  "payment_url": "https://buy.stripe.com/9B628t68109I5C447V9N308"
+}
